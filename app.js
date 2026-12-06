@@ -404,6 +404,11 @@
   }
 
   async function ensureMicrophone() {
+    if (navigator.audioSession) {
+      try {
+        navigator.audioSession.type = 'play-and-record';
+      } catch (_) {}
+    }
     if (!state.audioCtx) {
       const Ctx = window.AudioContext || window.webkitAudioContext;
       state.audioCtx = new Ctx({ sampleRate: 48000 });
@@ -474,6 +479,18 @@
     state.processor = null;
     state.sourceNode = null;
     state.stream = null;
+    if (state.audioCtx) {
+      const ctx = state.audioCtx;
+      state.audioCtx = null;
+      if (ctx.state !== 'closed') {
+        ctx.close().catch(() => {});
+      }
+    }
+    if (navigator.audioSession) {
+      try {
+        navigator.audioSession.type = 'playback';
+      } catch (_) {}
+    }
   }
 
   async function finalizeUtterance(chunks) {
@@ -602,7 +619,10 @@
   }
 
   async function stopCapture({ saveManual = true } = {}) {
-    if (!state.isListening) return;
+    if (!state.isListening) {
+      releaseMicrophone();
+      return;
+    }
     const wasManual = state.mode === 'manual' && state.manualRecording;
     const chunks = state.activeChunks;
     state.isListening = false;
@@ -622,12 +642,17 @@
     if (wasManual && saveManual && chunks.length > 0) {
       await finalizeUtterance(chunks);
     }
+    releaseMicrophone();
   }
 
   async function playCurrent() {
     if (!state.currentKey) return;
-    if (state.isListening) await stopCapture({ saveManual: false });
-    releaseMicrophone();
+    await stopCapture({ saveManual: false });
+    if (navigator.audioSession) {
+      try {
+        navigator.audioSession.type = 'playback';
+      } catch (_) {}
+    }
 
     const id = itemId(state.tab, state.currentKey);
     let url = null;
