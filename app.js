@@ -319,7 +319,7 @@
     }
 
     els.playBtn.disabled = !recorded;
-    els.deleteBtn.disabled = !state.localItems.has(itemId(state.tab, item.key));
+    els.deleteBtn.disabled = !recorded;
   }
 
   function stepCard(delta) {
@@ -994,7 +994,37 @@
     els.playBtn.addEventListener('click', playCurrent);
     els.deleteBtn.addEventListener('click', async () => {
       if (!state.currentKey) return;
-      await deleteLocalRecord(itemId(state.tab, state.currentKey));
+      const id = itemId(state.tab, state.currentKey);
+      els.deleteBtn.disabled = true;
+      await deleteLocalRecord(id);
+      if (state.remotePaths.has(id) && state.token) {
+        setSyncStatus(`Удаление ${id} с GitHub…`);
+        try {
+          const metaRes = await ghFetch(`/repos/${state.repo}/contents/${id}?ref=main`);
+          if (metaRes.ok) {
+            const meta = await metaRes.json();
+            const delRes = await ghFetch(`/repos/${state.repo}/contents/${id}`, {
+              method: 'DELETE',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                message: `Удаление ${id}`,
+                sha: meta.sha,
+                branch: 'main',
+              }),
+            });
+            if (delRes.ok) {
+              state.remotePaths.delete(id);
+              setSyncStatus(`Удалено (${state.remotePaths.size} на GitHub)`, 'ok');
+            } else {
+              setSyncStatus(`Не удалось удалить с GitHub (${delRes.status})`, 'err');
+            }
+          } else if (metaRes.status === 404) {
+            state.remotePaths.delete(id);
+          }
+        } catch (_) {
+          setSyncStatus('Нет сети — удалено только локально', 'warn');
+        }
+      }
       renderCard();
     });
 
