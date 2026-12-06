@@ -121,9 +121,9 @@
         <hr class="divider" />
 
         <div class="field-group">
-          <label for="vadSlider">Порог микрофона для автопотока: <strong id="vadVal">2.2%</strong></label>
-          <input id="vadSlider" type="range" min="0.8" max="8.0" step="0.2" value="2.2" />
-          <div class="field-hint">Если пропускает начало или срабатывает на фон — подвигайте ползунок.</div>
+          <label for="vadSlider">Порог микрофона для автопотока: <strong id="vadVal">-38 dB</strong></label>
+          <input id="vadSlider" type="range" min="-48" max="-18" step="1" value="-38" />
+          <div class="field-hint">Левее — срабатывает на тихий голос; правее — игнорирует шум комнаты.</div>
         </div>
 
         <div class="field-group">

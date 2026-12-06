@@ -2,8 +2,11 @@
   const DEFAULT_REPO = 'arturatti/piPanda-voice-inbox';
   const STORAGE_REPO = 'pipanda_gh_repo';
   const STORAGE_TOKEN = 'pipanda_gh_pat';
-  const STORAGE_VAD = 'pipanda_vad_pct';
+  const STORAGE_VAD = 'pipanda_vad_db';
   const STORAGE_SILENCE = 'pipanda_silence_ms';
+
+  const DB_MIN = -58;
+  const DB_MAX = -6;
 
   const DB_NAME = 'pipanda_voice_db';
   const STORE_NAME = 'recordings';
@@ -19,7 +22,7 @@
     remotePaths: new Set(),
     repo: localStorage.getItem(STORAGE_REPO) || DEFAULT_REPO,
     token: localStorage.getItem(STORAGE_TOKEN) || '',
-    vadPct: parseFloat(localStorage.getItem(STORAGE_VAD) || '2.2'),
+    vadDb: parseFloat(localStorage.getItem(STORAGE_VAD) || '-38'),
     silenceMs: parseInt(localStorage.getItem(STORAGE_SILENCE) || '750', 10),
     syncing: false,
     stream: null,
@@ -33,7 +36,7 @@
     cooldownUntil: 0,
     preRollChunks: [],
     activeChunks: [],
-    noiseFloor: 0.004,
+    noiseFloorDb: -54,
     calibratingUntil: 0,
     wakeLock: null,
     playingAudio: null,
@@ -435,16 +438,55 @@
     return Math.sqrt(sum / buf.length);
   }
 
+  function rmsToDb(rms) {
+    return 20 * Math.log10(Math.max(rms, 1e-5));
+  }
+
+  function dbToPct(db) {
+    return Math.max(0, Math.min(100, Math.round(((db - DB_MIN) / (DB_MAX - DB_MIN)) * 100)));
+  }
+
+  function getEffectiveThresholdDb() {
+    return Math.min(-14, Math.max(state.vadDb, state.noiseFloorDb + 8));
+  }
+
+  function normalizeSamples(samples) {
+    let peak = 0;
+    for (let i = 0; i < samples.length; i++) {
+      const a = Math.abs(samples[i]);
+      if (a > peak) peak = a;
+    }
+    if (peak < 0.008 || peak >= 0.82) return samples;
+    const gain = Math.min(6.0, 0.82 / peak);
+    const out = new Float32Array(samples.length);
+    for (let i = 0; i < samples.length; i++) {
+      out[i] = Math.max(-1, Math.min(1, samples[i] * gain));
+    }
+    return out;
+  }
+
+  function releaseMicrophone() {
+    try {
+      state.processor?.disconnect();
+      state.sourceNode?.disconnect();
+      state.stream?.getTracks().forEach((t) => t.stop());
+    } catch (_) {}
+    state.processor = null;
+    state.sourceNode = null;
+    state.stream = null;
+  }
+
   async function finalizeUtterance(chunks) {
     const key = state.currentKey;
     const tab = state.tab;
     if (!key) return;
-    const samples = mergeFloatChunks(chunks);
+    const rawSamples = mergeFloatChunks(chunks);
     const sampleRate = state.audioCtx ? state.audioCtx.sampleRate : 48000;
-    if (samples.length < sampleRate * 0.12) {
+    if (rawSamples.length < sampleRate * 0.12) {
       els.recorderHint.textContent = 'Слишком короткий звук — повторите слово';
       return;
     }
+    const samples = normalizeSamples(rawSamples);
     const blob = encodeWav16(samples, sampleRate);
     const id = itemId(tab, key);
     await putLocalRecord({
@@ -467,10 +509,10 @@
     const input = ev.inputBuffer.getChannelData(0);
     const copy = new Float32Array(input);
     const rms = calcRms(copy);
+    const db = rmsToDb(rms);
     const now = performance.now();
 
-    const meterPct = Math.min(100, Math.round((rms / 0.12) * 100));
-    els.meterFill.style.width = `${meterPct}%`;
+    els.meterFill.style.width = `${dbToPct(db)}%`;
 
     if (state.mode === 'manual') {
       if (state.manualRecording) {
@@ -485,7 +527,8 @@
     }
 
     if (now < state.calibratingUntil) {
-      state.noiseFloor = Math.max(state.noiseFloor * 0.8 + rms * 0.2, 0.002);
+      state.noiseFloorDb = state.noiseFloorDb * 0.75 + Math.min(-24, db) * 0.25;
+      els.meterThreshold.style.left = `${dbToPct(getEffectiveThresholdDb())}%`;
       return;
     }
 
@@ -493,10 +536,11 @@
     state.preRollChunks.push(copy);
     if (state.preRollChunks.length > 8) state.preRollChunks.shift();
 
-    const threshold = Math.max(state.vadPct / 100 * 0.12, state.noiseFloor * 2.4);
+    const thresholdDb = getEffectiveThresholdDb();
+    els.meterThreshold.style.left = `${dbToPct(thresholdDb)}%`;
 
     if (state.speechStartedAt === 0) {
-      if (rms >= threshold) {
+      if (db >= thresholdDb) {
         state.speechStartedAt = now;
         state.lastVoiceAt = now;
         state.activeChunks = [...state.preRollChunks];
@@ -506,7 +550,7 @@
       }
     } else {
       state.activeChunks.push(copy);
-      if (rms >= threshold * 0.72) {
+      if (db >= thresholdDb - 4) {
         state.lastVoiceAt = now;
       } else if (now - state.lastVoiceAt >= state.silenceMs) {
         const speechDuration = state.lastVoiceAt - state.speechStartedAt;
@@ -539,7 +583,7 @@
 
       if (state.mode === 'auto') {
         state.calibratingUntil = performance.now() + 350;
-        state.noiseFloor = 0.003;
+        state.noiseFloorDb = -54;
         els.promptCard.classList.add('listening');
         els.recordBtn.classList.add('active');
         els.recordBtnLabel.textContent = 'Стоп';
@@ -583,6 +627,7 @@
   async function playCurrent() {
     if (!state.currentKey) return;
     if (state.isListening) await stopCapture({ saveManual: false });
+    releaseMicrophone();
 
     const id = itemId(state.tab, state.currentKey);
     let url = null;
@@ -853,10 +898,9 @@
 
   // --- Wire UI ---
   function updateThresholdUi() {
-    els.vadVal.textContent = `${state.vadPct.toFixed(1)}%`;
-    els.vadSlider.value = String(state.vadPct);
-    const pct = Math.min(95, Math.round((state.vadPct / 10.0) * 100));
-    els.meterThreshold.style.left = `${pct}%`;
+    els.vadVal.textContent = `${Math.round(state.vadDb)} dB`;
+    els.vadSlider.value = String(state.vadDb);
+    els.meterThreshold.style.left = `${dbToPct(getEffectiveThresholdDb())}%`;
     els.silenceVal.textContent = String(state.silenceMs);
     els.silenceSlider.value = String(state.silenceMs);
   }
@@ -956,8 +1000,8 @@
     els.refreshRemoteBtn.addEventListener('click', refreshRemoteList);
 
     els.vadSlider.addEventListener('input', (e) => {
-      state.vadPct = parseFloat(e.target.value);
-      localStorage.setItem(STORAGE_VAD, String(state.vadPct));
+      state.vadDb = parseFloat(e.target.value);
+      localStorage.setItem(STORAGE_VAD, String(state.vadDb));
       updateThresholdUi();
     });
     els.silenceSlider.addEventListener('input', (e) => {
