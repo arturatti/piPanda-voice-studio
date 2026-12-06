@@ -1,0 +1,4621 @@
+{
+  "words": [
+    {
+      "key": "mama",
+      "word": "Мама",
+      "display": "Мама",
+      "split": "Ма-ма",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "papa",
+      "word": "Папа",
+      "display": "Папа",
+      "split": "Па-па",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "divan",
+      "word": "Диван",
+      "display": "Диван",
+      "split": "Ди-ван",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "krovatq",
+      "word": "Кровать",
+      "display": "Кровать",
+      "split": "Кро-вать",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "podushka",
+      "word": "Подушка",
+      "display": "Подушка",
+      "split": "По-душ-ка",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "odeyalo",
+      "word": "Одеяло",
+      "display": "Одея́ло",
+      "split": "О-де-я-ло",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "lampa",
+      "word": "Лампа",
+      "display": "Лампа",
+      "split": "Лам-па",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "chasy",
+      "word": "Часы",
+      "display": "Часы",
+      "split": "Ча-сы",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "kniga",
+      "word": "Книга",
+      "display": "Книга",
+      "split": "Кни-га",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "chashka",
+      "word": "Чашка",
+      "display": "Чашка",
+      "split": "Чаш-ка",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "lozhka",
+      "word": "Ложка",
+      "display": "Ложка",
+      "split": "Лож-ка",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "chajnik",
+      "word": "Чайник",
+      "display": "Чайник",
+      "split": "Чай-ник",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "zerkalo",
+      "word": "Зеркало",
+      "display": "Зе́ркало",
+      "split": "Зер-ка-ло",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "telefon",
+      "word": "Телефон",
+      "display": "Телефо́н",
+      "split": "Те-ле-фон",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "zontik",
+      "word": "Зонтик",
+      "display": "Зонтик",
+      "split": "Зон-тик",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "ochki",
+      "word": "Очки",
+      "display": "Очки",
+      "split": "Оч-ки",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "shapka",
+      "word": "Шапка",
+      "display": "Шапка",
+      "split": "Шап-ка",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "sapogi",
+      "word": "Сапоги",
+      "display": "Сапоги",
+      "split": "Са-по-ги",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "botinki",
+      "word": "Ботинки",
+      "display": "Ботинки",
+      "split": "Бо-тин-ки",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "noski",
+      "word": "Носки",
+      "display": "Носки",
+      "split": "Нос-ки",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "kurtka",
+      "word": "Куртка",
+      "display": "Куртка",
+      "split": "Курт-ка",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "varezhki",
+      "word": "Варежки",
+      "display": "Ва́режки",
+      "split": "Ва-реж-ки",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "ryukzak",
+      "word": "Рюкзак",
+      "display": "Рюкза́к",
+      "split": "Рюк-зак",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "vedro",
+      "word": "Ведро",
+      "display": "Ведро",
+      "split": "Вед-ро",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "mylo",
+      "word": "Мыло",
+      "display": "Мыло",
+      "split": "Мы-ло",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "schyotka",
+      "word": "Щётка",
+      "display": "Щётка",
+      "split": "Щёт-ка",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "kubiki",
+      "word": "Кубики",
+      "display": "Кубики",
+      "split": "Ку-би-ки",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "kukla",
+      "word": "Кукла",
+      "display": "Кукла",
+      "split": "Кук-ла",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "piramidka",
+      "word": "Пирамидка",
+      "display": "Пирами́дка",
+      "split": "Пи-ра-мид-ка",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "baraban",
+      "word": "Барабан",
+      "display": "Бараба́н",
+      "split": "Ба-ра-бан",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "gitara",
+      "word": "Гитара",
+      "display": "Гита́ра",
+      "split": "Ги-та-ра",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "karandash",
+      "word": "Карандаш",
+      "display": "Каранда́ш",
+      "split": "Ка-ран-даш",
+      "setId": "standard",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "raptor",
+      "word": "Раптор",
+      "display": "Раптор",
+      "split": "Рап-тор",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "dinozavr",
+      "word": "Динозавр",
+      "display": "Диноза́вр",
+      "split": "Ди-но-завр",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "stegozavr",
+      "word": "Стегозавр",
+      "display": "Стегоза́вр",
+      "split": "Сте-го-завр",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "brontozavr",
+      "word": "Бронтозавр",
+      "display": "Бронтоза́вр",
+      "split": "Брон-то-завр",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "allozavr",
+      "word": "Аллозавр",
+      "display": "Аллоза́вр",
+      "split": "Ал-ло-завр",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "spinozavr",
+      "word": "Спинозавр",
+      "display": "Спиноза́вр",
+      "split": "Спи-но-завр",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "diplodok",
+      "word": "Диплодок",
+      "display": "Диплодо́к",
+      "split": "Дип-ло-док",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "tarbozavr",
+      "word": "Тарбозавр",
+      "display": "Тарбоза́вр",
+      "split": "Тар-бо-завр",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "karnozavr",
+      "word": "Карнозавр",
+      "display": "Карноза́вр",
+      "split": "Кар-но-завр",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "gadrozavr",
+      "word": "Гадрозавр",
+      "display": "Гадроза́вр",
+      "split": "Гад-ро-завр",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "tirannozavr",
+      "word": "Тираннозавр",
+      "display": "Тиранноза́вр",
+      "split": "Ти-ран-но-завр",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "tritseratops",
+      "word": "Трицератопс",
+      "display": "Трицера́топс",
+      "split": "Три-це-ра-топс",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "pterodaktilq",
+      "word": "Птеродактиль",
+      "display": "Птерода́ктиль",
+      "split": "Пте-ро-дак-тиль",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "ankilozavr",
+      "word": "Анкилозавр",
+      "display": "Анкилоза́вр",
+      "split": "Ан-ки-ло-завр",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "dilofozavr",
+      "word": "Дилофозавр",
+      "display": "Дилофоза́вр",
+      "split": "Ди-ло-фо-завр",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "pleziozavr",
+      "word": "Плезиозавр",
+      "display": "Плезиоза́вр",
+      "split": "Пле-зи-о-завр",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "mozazavr",
+      "word": "Мозазавр",
+      "display": "Мозаза́вр",
+      "split": "Мо-за-завр",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "ihtiozavr",
+      "word": "Ихтиозавр",
+      "display": "Ихтиоза́вр",
+      "split": "Их-ти-о-завр",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "parazaurolof",
+      "word": "Паразауролоф",
+      "display": "Паразауроло́ф",
+      "split": "Па-ра-за-у-ро-лоф",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "oviraptor",
+      "word": "Овираптор",
+      "display": "Овира́птор",
+      "split": "О-ви-рап-тор",
+      "setId": "dinosaurs",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "drakon",
+      "word": "Дракон",
+      "display": "Дракон",
+      "split": "Дра-кон",
+      "setId": "reptiles",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "krokodil",
+      "word": "Крокодил",
+      "display": "Крокодил",
+      "split": "Кро-ко-дил",
+      "setId": "reptiles",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "iguana",
+      "word": "Игуана",
+      "display": "Игуа́на",
+      "split": "И-гу-а-на",
+      "setId": "reptiles",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "yascheritsa",
+      "word": "Ящерица",
+      "display": "Я́щерица",
+      "split": "Я-ще-ри-ца",
+      "setId": "reptiles",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "cherepaha",
+      "word": "Черепаха",
+      "display": "Черепа́ха",
+      "split": "Че-ре-па-ха",
+      "setId": "reptiles",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "lyagushka",
+      "word": "Лягушка",
+      "display": "Лягушка",
+      "split": "Ля-гуш-ка",
+      "setId": "reptiles",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "varan",
+      "word": "Варан",
+      "display": "Варан",
+      "split": "Ва-ран",
+      "setId": "reptiles",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "hameleon",
+      "word": "Хамелеон",
+      "display": "Хамелео́н",
+      "split": "Ха-ме-ле-он",
+      "setId": "reptiles",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "kobra",
+      "word": "Кобра",
+      "display": "Кобра",
+      "split": "Коб-ра",
+      "setId": "reptiles",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "piton",
+      "word": "Питон",
+      "display": "Питон",
+      "split": "Пи-тон",
+      "setId": "reptiles",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "salamandra",
+      "word": "Саламандра",
+      "display": "Салама́ндра",
+      "split": "Са-ла-ман-дра",
+      "setId": "reptiles",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "gekkon",
+      "word": "Геккон",
+      "display": "Гекко́н",
+      "split": "Гек-кон",
+      "setId": "reptiles",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "agama",
+      "word": "Агама",
+      "display": "Ага́ма",
+      "split": "А-га-ма",
+      "setId": "reptiles",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "aksolotlq",
+      "word": "Аксолотль",
+      "display": "Аксоло́тль",
+      "split": "Ак-со-лотль",
+      "setId": "reptiles",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "zhaba",
+      "word": "Жаба",
+      "display": "Жаба",
+      "split": "Жа-ба",
+      "setId": "reptiles",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "uzhik",
+      "word": "Ужик",
+      "display": "Ужик",
+      "split": "У-жик",
+      "setId": "reptiles",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "traktor",
+      "word": "Трактор",
+      "display": "Трактор",
+      "split": "Трак-тор",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "ekskavator",
+      "word": "Экскаватор",
+      "display": "Экскава́тор",
+      "split": "Экс-ка-ва-тор",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "bulqdozer",
+      "word": "Бульдозер",
+      "display": "Бульдо́зер",
+      "split": "Буль-до-зер",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "samosval",
+      "word": "Самосвал",
+      "display": "Самосва́л",
+      "split": "Са-мо-свал",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "poezd",
+      "word": "Поезд",
+      "display": "Поезд",
+      "split": "По-езд",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "parovoz",
+      "word": "Паровоз",
+      "display": "Парово́з",
+      "split": "Па-ро-воз",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "vertolyot",
+      "word": "Вертолёт",
+      "display": "Вертолёт",
+      "split": "Вер-то-лёт",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "samolyot",
+      "word": "Самолёт",
+      "display": "Самолёт",
+      "split": "Са-мо-лёт",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "ledokol",
+      "word": "Ледокол",
+      "display": "Ледоко́л",
+      "split": "Ле-до-кол",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "podlodka",
+      "word": "Подлодка",
+      "display": "Подло́дка",
+      "split": "Под-лод-ка",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "tramvaj",
+      "word": "Трамвай",
+      "display": "Трамва́й",
+      "split": "Трам-вай",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "mototsikl",
+      "word": "Мотоцикл",
+      "display": "Мотоци́кл",
+      "split": "Мо-то-цикл",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "gruzovik",
+      "word": "Грузовик",
+      "display": "Грузови́к",
+      "split": "Гру-зо-вик",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "avtobus",
+      "word": "Автобус",
+      "display": "Авто́бус",
+      "split": "Ав-то-бус",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "kombajn",
+      "word": "Комбайн",
+      "display": "Комба́йн",
+      "split": "Ком-байн",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "avtokran",
+      "word": "Автокран",
+      "display": "Автокра́н",
+      "split": "Ав-то-кран",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "mashina",
+      "word": "Машина",
+      "display": "Машина",
+      "split": "Ма-ши-на",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "velosiped",
+      "word": "Велосипед",
+      "display": "Велосипе́д",
+      "split": "Ве-ло-си-пед",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "trollejbus",
+      "word": "Троллейбус",
+      "display": "Тролле́йбус",
+      "split": "Трол-лей-бус",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "kater",
+      "word": "Катер",
+      "display": "Катер",
+      "split": "Ка-тер",
+      "setId": "transport",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "kosmos",
+      "word": "Космос",
+      "display": "Космос",
+      "split": "Кос-мос",
+      "setId": "space",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "kosmonavt",
+      "word": "Космонавт",
+      "display": "Космона́вт",
+      "split": "Кос-мо-навт",
+      "setId": "space",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "lunohod",
+      "word": "Луноход",
+      "display": "Лунохо́д",
+      "split": "Лу-но-ход",
+      "setId": "space",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "marsohod",
+      "word": "Марсоход",
+      "display": "Марсохо́д",
+      "split": "Мар-со-ход",
+      "setId": "space",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "planeta",
+      "word": "Планета",
+      "display": "Плане́та",
+      "split": "Пла-не-та",
+      "setId": "space",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "sputnik",
+      "word": "Спутник",
+      "display": "Спутник",
+      "split": "Спут-ник",
+      "setId": "space",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "skafandr",
+      "word": "Скафандр",
+      "display": "Скафа́ндр",
+      "split": "Ска-фандр",
+      "setId": "space",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "teleskop",
+      "word": "Телескоп",
+      "display": "Телеско́п",
+      "split": "Те-лес-коп",
+      "setId": "space",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "zvezda",
+      "word": "Звезда",
+      "display": "Звезда",
+      "split": "Звез-да",
+      "setId": "space",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "meteor",
+      "word": "Метеор",
+      "display": "Метео́р",
+      "split": "Ме-те-ор",
+      "setId": "space",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "galaktika",
+      "word": "Галактика",
+      "display": "Гала́ктика",
+      "split": "Га-лак-ти-ка",
+      "setId": "space",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "asteroid",
+      "word": "Астероид",
+      "display": "Астеро́ид",
+      "split": "Ас-те-ро-ид",
+      "setId": "space",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "raketa",
+      "word": "Ракета",
+      "display": "Ракета",
+      "split": "Ра-ке-та",
+      "setId": "space",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "stantsiya",
+      "word": "Станция",
+      "display": "Ста́нция",
+      "split": "Стан-ци-я",
+      "setId": "space",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "kosmodrom",
+      "word": "Космодром",
+      "display": "Космодро́м",
+      "split": "Кос-мо-дром",
+      "setId": "space",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "korablq",
+      "word": "Корабль",
+      "display": "Корабль",
+      "split": "Ко-рабль",
+      "setId": "space",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "merkurij",
+      "word": "Меркурий",
+      "display": "Мерку́рий",
+      "split": "Мер-ку-рий",
+      "setId": "solar",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "venera",
+      "word": "Венера",
+      "display": "Вене́ра",
+      "split": "Ве-не-ра",
+      "setId": "solar",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "zemlya",
+      "word": "Земля",
+      "display": "Земля",
+      "split": "Зем-ля",
+      "setId": "solar",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "mars",
+      "word": "Марс",
+      "display": "Марс",
+      "split": "Марс",
+      "setId": "solar",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "yupiter",
+      "word": "Юпитер",
+      "display": "Юпи́тер",
+      "split": "Ю-пи-тер",
+      "setId": "solar",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "uran",
+      "word": "Уран",
+      "display": "Ура́н",
+      "split": "У-ран",
+      "setId": "solar",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "neptun",
+      "word": "Нептун",
+      "display": "Непту́н",
+      "split": "Неп-тун",
+      "setId": "solar",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "pluton",
+      "word": "Плутон",
+      "display": "Плуто́н",
+      "split": "Плу-тон",
+      "setId": "solar",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "solntse",
+      "word": "Солнце",
+      "display": "Солнце",
+      "split": "Солн-це",
+      "setId": "solar",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "luna",
+      "word": "Луна",
+      "display": "Луна",
+      "split": "Лу-на",
+      "setId": "solar",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "saturn",
+      "word": "Сатурн",
+      "display": "Сату́рн",
+      "split": "Са-турн",
+      "setId": "solar",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "kometa",
+      "word": "Комета",
+      "display": "Коме́та",
+      "split": "Ко-ме-та",
+      "setId": "solar",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "akula",
+      "word": "Акула",
+      "display": "Акула",
+      "split": "А-ку-ла",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "delqfin",
+      "word": "Дельфин",
+      "display": "Дельфин",
+      "split": "Дель-фин",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "osqminog",
+      "word": "Осьминог",
+      "display": "Осьмино́г",
+      "split": "Ось-ми-ног",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "kashalot",
+      "word": "Кашалот",
+      "display": "Кашало́т",
+      "split": "Ка-ша-лот",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "meduza",
+      "word": "Медуза",
+      "display": "Медуза",
+      "split": "Ме-ду-за",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "omar",
+      "word": "Омар",
+      "display": "Омар",
+      "split": "О-мар",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "tigryonok",
+      "word": "Тигрёнок",
+      "display": "Тигрёнок",
+      "split": "Тиг-рё-нок",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "lqvyonok",
+      "word": "Львёнок",
+      "display": "Львёнок",
+      "split": "Львё-нок",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "slonyonok",
+      "word": "Слонёнок",
+      "display": "Слонёнок",
+      "split": "Сло-нё-нок",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "zhiraf",
+      "word": "Жираф",
+      "display": "Жираф",
+      "split": "Жи-раф",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "nosorog",
+      "word": "Носорог",
+      "display": "Носорог",
+      "split": "Но-со-рог",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "begemot",
+      "word": "Бегемот",
+      "display": "Бегемот",
+      "split": "Бе-ге-мот",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "kenguru",
+      "word": "Кенгуру",
+      "display": "Кенгуру́",
+      "split": "Кен-гу-ру",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "pantera",
+      "word": "Пантера",
+      "display": "Пантера",
+      "split": "Пан-те-ра",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "medvedq",
+      "word": "Медведь",
+      "display": "Медведь",
+      "split": "Мед-ведь",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "volchonok",
+      "word": "Волчонок",
+      "display": "Волчонок",
+      "split": "Вол-чо-нок",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "yozhik",
+      "word": "Ёжик",
+      "display": "Ёжик",
+      "split": "Ё-жик",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "zebra",
+      "word": "Зебра",
+      "display": "Зебра",
+      "split": "Зеб-ра",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "obezqyana",
+      "word": "Обезьяна",
+      "display": "Обезьяна",
+      "split": "О-бе-зья-на",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "tyulenq",
+      "word": "Тюлень",
+      "display": "Тюлень",
+      "split": "Тю-лень",
+      "setId": "animals",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "pauk",
+      "word": "Паук",
+      "display": "Паук",
+      "split": "Па-ук",
+      "setId": "insects",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "skorpion",
+      "word": "Скорпион",
+      "display": "Скорпио́н",
+      "split": "Скор-пи-он",
+      "setId": "insects",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "bogomol",
+      "word": "Богомол",
+      "display": "Богомо́л",
+      "split": "Бо-го-мол",
+      "setId": "insects",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "strekoza",
+      "word": "Стрекоза",
+      "display": "Стрекоза́",
+      "split": "Стре-ко-за",
+      "setId": "insects",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "muravej",
+      "word": "Муравей",
+      "display": "Мураве́й",
+      "split": "Му-ра-вей",
+      "setId": "insects",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "kuznechik",
+      "word": "Кузнечик",
+      "display": "Кузне́чик",
+      "split": "Куз-не-чик",
+      "setId": "insects",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "sverchok",
+      "word": "Сверчок",
+      "display": "Сверчок",
+      "split": "Свер-чок",
+      "setId": "insects",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "tsikada",
+      "word": "Цикада",
+      "display": "Цика́да",
+      "split": "Ци-ка-да",
+      "setId": "insects",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "gusenitsa",
+      "word": "Гусеница",
+      "display": "Гу́сеница",
+      "split": "Гу-се-ни-ца",
+      "setId": "insects",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "svetlyachok",
+      "word": "Светлячок",
+      "display": "Светлячо́к",
+      "split": "Свет-ля-чок",
+      "setId": "insects",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "babochka",
+      "word": "Бабочка",
+      "display": "Бабочка",
+      "split": "Ба-боч-ка",
+      "setId": "insects",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "pchela",
+      "word": "Пчела",
+      "display": "Пчела",
+      "split": "Пче-ла",
+      "setId": "insects",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "komar",
+      "word": "Комар",
+      "display": "Комар",
+      "split": "Ко-мар",
+      "setId": "insects",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "motylyok",
+      "word": "Мотылёк",
+      "display": "Мотылёк",
+      "split": "Мо-ты-лёк",
+      "setId": "insects",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "shershenq",
+      "word": "Шершень",
+      "display": "Ше́ршень",
+      "split": "Шер-шень",
+      "setId": "insects",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "osa",
+      "word": "Оса",
+      "display": "Оса",
+      "split": "О-са",
+      "setId": "insects",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "rytsarq",
+      "word": "Рыцарь",
+      "display": "Рыцарь",
+      "split": "Ры-царь",
+      "setId": "adventures",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "zamok",
+      "word": "Замок",
+      "display": "За́мок",
+      "split": "За-мок",
+      "setId": "adventures",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "pirat",
+      "word": "Пират",
+      "display": "Пират",
+      "split": "Пи-рат",
+      "setId": "adventures",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "kompas",
+      "word": "Компас",
+      "display": "Ко́мпас",
+      "split": "Ком-пас",
+      "setId": "adventures",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "sunduk",
+      "word": "Сундук",
+      "display": "Сундук",
+      "split": "Сун-дук",
+      "setId": "adventures",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "yakorq",
+      "word": "Якорь",
+      "display": "Якорь",
+      "split": "Я-корь",
+      "setId": "adventures",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "mayak",
+      "word": "Маяк",
+      "display": "Маяк",
+      "split": "Ма-як",
+      "setId": "adventures",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "korona",
+      "word": "Корона",
+      "display": "Корона",
+      "split": "Ко-ро-на",
+      "setId": "adventures",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "arbalet",
+      "word": "Арбалет",
+      "display": "Арбале́т",
+      "split": "Ар-ба-лет",
+      "setId": "adventures",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "sablya",
+      "word": "Сабля",
+      "display": "Сабля",
+      "split": "Саб-ля",
+      "setId": "adventures",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "bashnya",
+      "word": "Башня",
+      "display": "Башня",
+      "split": "Баш-ня",
+      "setId": "adventures",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "katapulqta",
+      "word": "Катапульта",
+      "display": "Катапу́льта",
+      "split": "Ка-та-пуль-та",
+      "setId": "adventures",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "karta",
+      "word": "Карта",
+      "display": "Карта",
+      "split": "Кар-та",
+      "setId": "adventures",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "pushka",
+      "word": "Пушка",
+      "display": "Пушка",
+      "split": "Пуш-ка",
+      "setId": "adventures",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "parusnik",
+      "word": "Парусник",
+      "display": "Па́русник",
+      "split": "Па-рус-ник",
+      "setId": "adventures",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "fakel",
+      "word": "Факел",
+      "display": "Факел",
+      "split": "Фа-кел",
+      "setId": "adventures",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "arbuz",
+      "word": "Арбуз",
+      "display": "Арбуз",
+      "split": "Ар-буз",
+      "setId": "food",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "ananas",
+      "word": "Ананас",
+      "display": "Анана́с",
+      "split": "А-на-нас",
+      "setId": "food",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "banan",
+      "word": "Банан",
+      "display": "Банан",
+      "split": "Ба-нан",
+      "setId": "food",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "yabloko",
+      "word": "Яблоко",
+      "display": "Яблоко",
+      "split": "Яб-ло-ко",
+      "setId": "food",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "pitstsa",
+      "word": "Пицца",
+      "display": "Пицца",
+      "split": "Пиц-ца",
+      "setId": "food",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "morozhenoe",
+      "word": "Мороженое",
+      "display": "Моро́женое",
+      "split": "Мо-ро-же-но-е",
+      "setId": "food",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "shokolad",
+      "word": "Шоколад",
+      "display": "Шокола́д",
+      "split": "Шо-ко-лад",
+      "setId": "food",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "klubnika",
+      "word": "Клубника",
+      "display": "Клубника",
+      "split": "Клуб-ни-ка",
+      "setId": "food",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "apelqsin",
+      "word": "Апельсин",
+      "display": "Апельси́н",
+      "split": "А-пель-син",
+      "setId": "food",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "pirog",
+      "word": "Пирог",
+      "display": "Пирог",
+      "split": "Пи-рог",
+      "setId": "food",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "limon",
+      "word": "Лимон",
+      "display": "Лимон",
+      "split": "Ли-мон",
+      "setId": "food",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "grusha",
+      "word": "Груша",
+      "display": "Груша",
+      "split": "Гру-ша",
+      "setId": "food",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "pechenqe",
+      "word": "Печенье",
+      "display": "Печенье",
+      "split": "Пе-че-нье",
+      "setId": "food",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "konfeta",
+      "word": "Конфета",
+      "display": "Конфета",
+      "split": "Кон-фе-та",
+      "setId": "food",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "vinograd",
+      "word": "Виноград",
+      "display": "Виногра́д",
+      "split": "Ви-но-град",
+      "setId": "food",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "moloko",
+      "word": "Молоко",
+      "display": "Молоко",
+      "split": "Мо-ло-ко",
+      "setId": "food",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "robot",
+      "word": "Робот",
+      "display": "Робот",
+      "split": "Ро-бот",
+      "setId": "robots",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "molotok",
+      "word": "Молоток",
+      "display": "Молото́к",
+      "split": "Мо-ло-ток",
+      "setId": "robots",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "pila",
+      "word": "Пила",
+      "display": "Пила",
+      "split": "Пи-ла",
+      "setId": "robots",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "kirka",
+      "word": "Кирка",
+      "display": "Кирка",
+      "split": "Кир-ка",
+      "setId": "robots",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "topor",
+      "word": "Топор",
+      "display": "Топор",
+      "split": "То-пор",
+      "setId": "robots",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "gajka",
+      "word": "Гайка",
+      "display": "Гайка",
+      "split": "Гай-ка",
+      "setId": "robots",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "shurup",
+      "word": "Шуруп",
+      "display": "Шуруп",
+      "split": "Шу-руп",
+      "setId": "robots",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "otvyortka",
+      "word": "Отвёртка",
+      "display": "Отвёртка",
+      "split": "От-вёрт-ка",
+      "setId": "robots",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "magnit",
+      "word": "Магнит",
+      "display": "Магни́т",
+      "split": "Маг-нит",
+      "setId": "robots",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "lazer",
+      "word": "Лазер",
+      "display": "Ла́зер",
+      "split": "Ла-зер",
+      "setId": "robots",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "fonarq",
+      "word": "Фонарь",
+      "display": "Фонарь",
+      "split": "Фо-нарь",
+      "setId": "robots",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "radar",
+      "word": "Радар",
+      "display": "Рада́р",
+      "split": "Ра-дар",
+      "setId": "robots",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "motor",
+      "word": "Мотор",
+      "display": "Мотор",
+      "split": "Мо-тор",
+      "setId": "robots",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "batarejka",
+      "word": "Батарейка",
+      "display": "Батаре́йка",
+      "split": "Ба-та-рей-ка",
+      "setId": "robots",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "lopata",
+      "word": "Лопата",
+      "display": "Лопата",
+      "split": "Ло-па-та",
+      "setId": "robots",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "shesteryonka",
+      "word": "Шестерёнка",
+      "display": "Шестерёнка",
+      "split": "Ше-сте-рён-ка",
+      "setId": "robots",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "vulkan",
+      "word": "Вулкан",
+      "display": "Вулкан",
+      "split": "Вул-кан",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "molniya",
+      "word": "Молния",
+      "display": "Молния",
+      "split": "Мол-ни-я",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "tornado",
+      "word": "Торнадо",
+      "display": "Торна́до",
+      "split": "Тор-на-до",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "ajsberg",
+      "word": "Айсберг",
+      "display": "А́йсберг",
+      "split": "Айс-берг",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "vodopad",
+      "word": "Водопад",
+      "display": "Водопа́д",
+      "split": "Во-до-пад",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "peschera",
+      "word": "Пещера",
+      "display": "Пеще́ра",
+      "split": "Пе-ще-ра",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "okean",
+      "word": "Океан",
+      "display": "Океа́н",
+      "split": "О-ке-ан",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "ostrov",
+      "word": "Остров",
+      "display": "О́стров",
+      "split": "Ост-ров",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "kamenq",
+      "word": "Камень",
+      "display": "Камень",
+      "split": "Ка-мень",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "snezhinka",
+      "word": "Снежинка",
+      "display": "Снежи́нка",
+      "split": "Сне-жин-ка",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "sugrob",
+      "word": "Сугроб",
+      "display": "Сугроб",
+      "split": "Суг-роб",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "groza",
+      "word": "Гроза",
+      "display": "Гроза",
+      "split": "Гро-за",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "veter",
+      "word": "Ветер",
+      "display": "Ветер",
+      "split": "Ве-тер",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "ozero",
+      "word": "Озеро",
+      "display": "О́зеро",
+      "split": "О-зе-ро",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "ruchej",
+      "word": "Ручей",
+      "display": "Руче́й",
+      "split": "Ру-чей",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "raduga",
+      "word": "Радуга",
+      "display": "Ра́дуга",
+      "split": "Ра-ду-га",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "oblako",
+      "word": "Облако",
+      "display": "О́блако",
+      "split": "Об-ла-ко",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "gora",
+      "word": "Гора",
+      "display": "Гора",
+      "split": "Го-ра",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "derevo",
+      "word": "Дерево",
+      "display": "Дерево",
+      "split": "Де-ре-во",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "polyana",
+      "word": "Поляна",
+      "display": "Поля́на",
+      "split": "По-ля-на",
+      "setId": "nature",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "oryol",
+      "word": "Орёл",
+      "display": "Орёл",
+      "split": "О-рёл",
+      "setId": "birds",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "sokol",
+      "word": "Сокол",
+      "display": "Сокол",
+      "split": "Со-кол",
+      "setId": "birds",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "popugaj",
+      "word": "Попугай",
+      "display": "Попугай",
+      "split": "По-пу-гай",
+      "setId": "birds",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "pingvin",
+      "word": "Пингвин",
+      "display": "Пингвин",
+      "split": "Пинг-вин",
+      "setId": "birds",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "straus",
+      "word": "Страус",
+      "display": "Страус",
+      "split": "Стра-ус",
+      "setId": "birds",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "flamingo",
+      "word": "Фламинго",
+      "display": "Флами́нго",
+      "split": "Фла-мин-го",
+      "setId": "birds",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "lebedq",
+      "word": "Лебедь",
+      "display": "Лебедь",
+      "split": "Ле-бедь",
+      "setId": "birds",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "dyatel",
+      "word": "Дятел",
+      "display": "Дятел",
+      "split": "Дя-тел",
+      "setId": "birds",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "tsaplya",
+      "word": "Цапля",
+      "display": "Цапля",
+      "split": "Цап-ля",
+      "setId": "birds",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "utka",
+      "word": "Утка",
+      "display": "Утка",
+      "split": "Ут-ка",
+      "setId": "birds",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "pelikan",
+      "word": "Пеликан",
+      "display": "Пелика́н",
+      "split": "Пе-ли-кан",
+      "setId": "birds",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "pavlin",
+      "word": "Павлин",
+      "display": "Павлин",
+      "split": "Пав-лин",
+      "setId": "birds",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "tukan",
+      "word": "Тукан",
+      "display": "Тукан",
+      "split": "Ту-кан",
+      "setId": "birds",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "chajka",
+      "word": "Чайка",
+      "display": "Чайка",
+      "split": "Чай-ка",
+      "setId": "birds",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "solovej",
+      "word": "Соловей",
+      "display": "Солове́й",
+      "split": "Со-ло-вей",
+      "setId": "birds",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "sova",
+      "word": "Сова",
+      "display": "Сова",
+      "split": "Со-ва",
+      "setId": "birds",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "futbol",
+      "word": "Футбол",
+      "display": "Футбол",
+      "split": "Фут-бол",
+      "setId": "sport",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "hokkej",
+      "word": "Хоккей",
+      "display": "Хоккей",
+      "split": "Хок-кей",
+      "setId": "sport",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "shajba",
+      "word": "Шайба",
+      "display": "Шайба",
+      "split": "Шай-ба",
+      "setId": "sport",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "myachik",
+      "word": "Мячик",
+      "display": "Мячик",
+      "split": "Мя-чик",
+      "setId": "sport",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "klyushka",
+      "word": "Клюшка",
+      "display": "Клюшка",
+      "split": "Клюш-ка",
+      "setId": "sport",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "vorota",
+      "word": "Ворота",
+      "display": "Ворота",
+      "split": "Во-ро-та",
+      "setId": "sport",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "batut",
+      "word": "Батут",
+      "display": "Батут",
+      "split": "Ба-тут",
+      "setId": "sport",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "lyzhi",
+      "word": "Лыжи",
+      "display": "Лыжи",
+      "split": "Лы-жи",
+      "setId": "sport",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "konqki",
+      "word": "Коньки",
+      "display": "Коньки",
+      "split": "Конь-ки",
+      "setId": "sport",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "samokat",
+      "word": "Самокат",
+      "display": "Самока́т",
+      "split": "Са-мо-кат",
+      "setId": "sport",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "roliki",
+      "word": "Ролики",
+      "display": "Ро́лики",
+      "split": "Ро-ли-ки",
+      "setId": "sport",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "medalq",
+      "word": "Медаль",
+      "display": "Медаль",
+      "split": "Ме-даль",
+      "setId": "sport",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "kubok",
+      "word": "Кубок",
+      "display": "Кубок",
+      "split": "Ку-бок",
+      "setId": "sport",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "svistok",
+      "word": "Свисток",
+      "display": "Свисток",
+      "split": "Свис-ток",
+      "setId": "sport",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "shtanga",
+      "word": "Штанга",
+      "display": "Штанга",
+      "split": "Штан-га",
+      "setId": "sport",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "skakalka",
+      "word": "Скакалка",
+      "display": "Скака́лка",
+      "split": "Ска-кал-ка",
+      "setId": "sport",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "pozharnyj",
+      "word": "Пожарный",
+      "display": "Пожа́рный",
+      "split": "По-жар-ный",
+      "setId": "professions",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "pilot",
+      "word": "Пилот",
+      "display": "Пилот",
+      "split": "Пи-лот",
+      "setId": "professions",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "kapitan",
+      "word": "Капитан",
+      "display": "Капита́н",
+      "split": "Ка-пи-тан",
+      "setId": "professions",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "doktor",
+      "word": "Доктор",
+      "display": "Доктор",
+      "split": "Док-тор",
+      "setId": "professions",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "povar",
+      "word": "Повар",
+      "display": "Повар",
+      "split": "По-вар",
+      "setId": "professions",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "stroitelq",
+      "word": "Строитель",
+      "display": "Строи́тель",
+      "split": "Стро-и-тель",
+      "setId": "professions",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "voditelq",
+      "word": "Водитель",
+      "display": "Води́тель",
+      "split": "Во-ди-тель",
+      "setId": "professions",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "detektiv",
+      "word": "Детектив",
+      "display": "Детекти́в",
+      "split": "Де-тек-тив",
+      "setId": "professions",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "hudozhnik",
+      "word": "Художник",
+      "display": "Худо́жник",
+      "split": "Ху-дож-ник",
+      "setId": "professions",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "fokusnik",
+      "word": "Фокусник",
+      "display": "Фо́кусник",
+      "split": "Фо-кус-ник",
+      "setId": "professions",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "matros",
+      "word": "Матрос",
+      "display": "Матрос",
+      "split": "Мат-рос",
+      "setId": "professions",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "fermer",
+      "word": "Фермер",
+      "display": "Фермер",
+      "split": "Фер-мер",
+      "setId": "professions",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "spasatelq",
+      "word": "Спасатель",
+      "display": "Спаса́тель",
+      "split": "Спа-са-тель",
+      "setId": "professions",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "rybak",
+      "word": "Рыбак",
+      "display": "Рыбак",
+      "split": "Ры-бак",
+      "setId": "professions",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "inzhener",
+      "word": "Инженер",
+      "display": "Инжене́р",
+      "split": "Ин-же-нер",
+      "setId": "professions",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "kloun",
+      "word": "Клоун",
+      "display": "Клоун",
+      "split": "Кло-ун",
+      "setId": "professions",
+      "setTitle": "Профессии"
+    }
+  ],
+  "syllables": [
+    {
+      "key": "a",
+      "text": "а",
+      "exampleSplit": "И-гу-а-на",
+      "exampleDisplay": "Игуа́на",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "e",
+      "text": "е",
+      "exampleSplit": "Мо-ро-же-но-е",
+      "exampleDisplay": "Моро́женое",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "i",
+      "text": "и",
+      "exampleSplit": "И-гу-а-на",
+      "exampleDisplay": "Игуа́на",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "o",
+      "text": "о",
+      "exampleSplit": "О-де-я-ло",
+      "exampleDisplay": "Одея́ло",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "u",
+      "text": "у",
+      "exampleSplit": "Па-ра-за-у-ро-лоф",
+      "exampleDisplay": "Паразауроло́ф",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "yu",
+      "text": "ю",
+      "exampleSplit": "Ю-пи-тер",
+      "exampleDisplay": "Юпи́тер",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "ya",
+      "text": "я",
+      "exampleSplit": "О-де-я-ло",
+      "exampleDisplay": "Одея́ло",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "yo",
+      "text": "ё",
+      "exampleSplit": "Ё-жик",
+      "exampleDisplay": "Ёжик",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "av",
+      "text": "ав",
+      "exampleSplit": "Ав-то-бус",
+      "exampleDisplay": "Авто́бус",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "ak",
+      "text": "ак",
+      "exampleSplit": "Ак-со-лотль",
+      "exampleDisplay": "Аксоло́тль",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "al",
+      "text": "ал",
+      "exampleSplit": "Ал-ло-завр",
+      "exampleDisplay": "Аллоза́вр",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "an",
+      "text": "ан",
+      "exampleSplit": "Ан-ки-ло-завр",
+      "exampleDisplay": "Анкилоза́вр",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "ar",
+      "text": "ар",
+      "exampleSplit": "Ар-ба-лет",
+      "exampleDisplay": "Арбале́т",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "as",
+      "text": "ас",
+      "exampleSplit": "Ас-те-ро-ид",
+      "exampleDisplay": "Астеро́ид",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "ba",
+      "text": "ба",
+      "exampleSplit": "Ба-ра-бан",
+      "exampleDisplay": "Бараба́н",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "be",
+      "text": "бе",
+      "exampleSplit": "Бе-ге-мот",
+      "exampleDisplay": "Бегемот",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "bi",
+      "text": "би",
+      "exampleSplit": "Ку-би-ки",
+      "exampleDisplay": "Кубики",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "bo",
+      "text": "бо",
+      "exampleSplit": "Бо-тин-ки",
+      "exampleDisplay": "Ботинки",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "va",
+      "text": "ва",
+      "exampleSplit": "Ва-реж-ки",
+      "exampleDisplay": "Ва́режки",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "ve",
+      "text": "ве",
+      "exampleSplit": "Ве-ло-си-пед",
+      "exampleDisplay": "Велосипе́д",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "vi",
+      "text": "ви",
+      "exampleSplit": "О-ви-рап-тор",
+      "exampleDisplay": "Овира́птор",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "vo",
+      "text": "во",
+      "exampleSplit": "Во-до-пад",
+      "exampleDisplay": "Водопа́д",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "ga",
+      "text": "га",
+      "exampleSplit": "Кни-га",
+      "exampleDisplay": "Книга",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "ge",
+      "text": "ге",
+      "exampleSplit": "Бе-ге-мот",
+      "exampleDisplay": "Бегемот",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "gi",
+      "text": "ги",
+      "exampleSplit": "Са-по-ги",
+      "exampleDisplay": "Сапоги",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "go",
+      "text": "го",
+      "exampleSplit": "Сте-го-завр",
+      "exampleDisplay": "Стегоза́вр",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "gu",
+      "text": "гу",
+      "exampleSplit": "И-гу-а-на",
+      "exampleDisplay": "Игуа́на",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "da",
+      "text": "да",
+      "exampleSplit": "Звез-да",
+      "exampleDisplay": "Звезда",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "de",
+      "text": "де",
+      "exampleSplit": "О-де-я-ло",
+      "exampleDisplay": "Одея́ло",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "di",
+      "text": "ди",
+      "exampleSplit": "Ди-ван",
+      "exampleDisplay": "Диван",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "do",
+      "text": "до",
+      "exampleSplit": "Буль-до-зер",
+      "exampleDisplay": "Бульдо́зер",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "du",
+      "text": "ду",
+      "exampleSplit": "Ме-ду-за",
+      "exampleDisplay": "Медуза",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "dya",
+      "text": "дя",
+      "exampleSplit": "Дя-тел",
+      "exampleDisplay": "Дятел",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "zha",
+      "text": "жа",
+      "exampleSplit": "Жа-ба",
+      "exampleDisplay": "Жаба",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "zhe",
+      "text": "же",
+      "exampleSplit": "Мо-ро-же-но-е",
+      "exampleDisplay": "Моро́женое",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "zhi",
+      "text": "жи",
+      "exampleSplit": "Жи-раф",
+      "exampleDisplay": "Жираф",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "za",
+      "text": "за",
+      "exampleSplit": "Мо-за-завр",
+      "exampleDisplay": "Мозаза́вр",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "ze",
+      "text": "зе",
+      "exampleSplit": "О-зе-ро",
+      "exampleDisplay": "О́зеро",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "zi",
+      "text": "зи",
+      "exampleSplit": "Пле-зи-о-завр",
+      "exampleDisplay": "Плезиоза́вр",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "zo",
+      "text": "зо",
+      "exampleSplit": "Гру-зо-вик",
+      "exampleDisplay": "Грузови́к",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "id",
+      "text": "ид",
+      "exampleSplit": "Ас-те-ро-ид",
+      "exampleDisplay": "Астеро́ид",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "in",
+      "text": "ин",
+      "exampleSplit": "Ин-же-нер",
+      "exampleDisplay": "Инжене́р",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "ih",
+      "text": "их",
+      "exampleSplit": "Их-ти-о-завр",
+      "exampleDisplay": "Ихтиоза́вр",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "ka",
+      "text": "ка",
+      "exampleSplit": "По-душ-ка",
+      "exampleDisplay": "Подушка",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "ke",
+      "text": "ке",
+      "exampleSplit": "Ра-ке-та",
+      "exampleDisplay": "Ракета",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "ki",
+      "text": "ки",
+      "exampleSplit": "Оч-ки",
+      "exampleDisplay": "Очки",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "ko",
+      "text": "ко",
+      "exampleSplit": "Кро-ко-дил",
+      "exampleDisplay": "Крокодил",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "ku",
+      "text": "ку",
+      "exampleSplit": "Ку-би-ки",
+      "exampleDisplay": "Кубики",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "la",
+      "text": "ла",
+      "exampleSplit": "Кук-ла",
+      "exampleDisplay": "Кукла",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "le",
+      "text": "ле",
+      "exampleSplit": "Те-ле-фон",
+      "exampleDisplay": "Телефо́н",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "li",
+      "text": "ли",
+      "exampleSplit": "Ли-мон",
+      "exampleDisplay": "Лимон",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "lo",
+      "text": "ло",
+      "exampleSplit": "О-де-я-ло",
+      "exampleDisplay": "Одея́ло",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "lu",
+      "text": "лу",
+      "exampleSplit": "Лу-но-ход",
+      "exampleDisplay": "Лунохо́д",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "ly",
+      "text": "лы",
+      "exampleSplit": "Лы-жи",
+      "exampleDisplay": "Лыжи",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "lya",
+      "text": "ля",
+      "exampleSplit": "Ля-гуш-ка",
+      "exampleDisplay": "Лягушка",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "ma",
+      "text": "ма",
+      "exampleSplit": "Ма-ма",
+      "exampleDisplay": "Мама",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "me",
+      "text": "ме",
+      "exampleSplit": "Ха-ме-ле-он",
+      "exampleDisplay": "Хамелео́н",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "mi",
+      "text": "ми",
+      "exampleSplit": "Ось-ми-ног",
+      "exampleDisplay": "Осьмино́г",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "mo",
+      "text": "мо",
+      "exampleSplit": "Мо-за-завр",
+      "exampleDisplay": "Мозаза́вр",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "mu",
+      "text": "му",
+      "exampleSplit": "Му-ра-вей",
+      "exampleDisplay": "Мураве́й",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "my",
+      "text": "мы",
+      "exampleSplit": "Мы-ло",
+      "exampleDisplay": "Мыло",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "mya",
+      "text": "мя",
+      "exampleSplit": "Мя-чик",
+      "exampleDisplay": "Мячик",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "na",
+      "text": "на",
+      "exampleSplit": "И-гу-а-на",
+      "exampleDisplay": "Игуа́на",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "ne",
+      "text": "не",
+      "exampleSplit": "Пла-не-та",
+      "exampleDisplay": "Плане́та",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "ni",
+      "text": "ни",
+      "exampleSplit": "Гу-се-ни-ца",
+      "exampleDisplay": "Гу́сеница",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "no",
+      "text": "но",
+      "exampleSplit": "Ди-но-завр",
+      "exampleDisplay": "Диноза́вр",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "nya",
+      "text": "ня",
+      "exampleSplit": "Баш-ня",
+      "exampleDisplay": "Башня",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "nyo",
+      "text": "нё",
+      "exampleSplit": "Сло-нё-нок",
+      "exampleDisplay": "Слонёнок",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "ob",
+      "text": "об",
+      "exampleSplit": "Об-ла-ко",
+      "exampleDisplay": "О́блако",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "on",
+      "text": "он",
+      "exampleSplit": "Ха-ме-ле-он",
+      "exampleDisplay": "Хамелео́н",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "or",
+      "text": "ор",
+      "exampleSplit": "Ме-те-ор",
+      "exampleDisplay": "Метео́р",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "ot",
+      "text": "от",
+      "exampleSplit": "От-вёрт-ка",
+      "exampleDisplay": "Отвёртка",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "och",
+      "text": "оч",
+      "exampleSplit": "Оч-ки",
+      "exampleDisplay": "Очки",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "pa",
+      "text": "па",
+      "exampleSplit": "Па-па",
+      "exampleDisplay": "Папа",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "pe",
+      "text": "пе",
+      "exampleSplit": "Пе-че-нье",
+      "exampleDisplay": "Печенье",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "pi",
+      "text": "пи",
+      "exampleSplit": "Пи-ра-мид-ка",
+      "exampleDisplay": "Пирами́дка",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "po",
+      "text": "по",
+      "exampleSplit": "По-душ-ка",
+      "exampleDisplay": "Подушка",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "pu",
+      "text": "пу",
+      "exampleSplit": "По-пу-гай",
+      "exampleDisplay": "Попугай",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "ra",
+      "text": "ра",
+      "exampleSplit": "Пи-ра-мид-ка",
+      "exampleDisplay": "Пирами́дка",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "re",
+      "text": "ре",
+      "exampleSplit": "Че-ре-па-ха",
+      "exampleDisplay": "Черепа́ха",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "ri",
+      "text": "ри",
+      "exampleSplit": "Я-ще-ри-ца",
+      "exampleDisplay": "Я́щерица",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "ro",
+      "text": "ро",
+      "exampleSplit": "Вед-ро",
+      "exampleDisplay": "Ведро",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "ru",
+      "text": "ру",
+      "exampleSplit": "Кен-гу-ру",
+      "exampleDisplay": "Кенгуру́",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "ry",
+      "text": "ры",
+      "exampleSplit": "Ры-царь",
+      "exampleDisplay": "Рыцарь",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "ryo",
+      "text": "рё",
+      "exampleSplit": "Тиг-рё-нок",
+      "exampleDisplay": "Тигрёнок",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "sa",
+      "text": "са",
+      "exampleSplit": "Са-по-ги",
+      "exampleDisplay": "Сапоги",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "se",
+      "text": "се",
+      "exampleSplit": "Гу-се-ни-ца",
+      "exampleDisplay": "Гу́сеница",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "si",
+      "text": "си",
+      "exampleSplit": "Ве-ло-си-пед",
+      "exampleDisplay": "Велосипе́д",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "so",
+      "text": "со",
+      "exampleSplit": "Ак-со-лотль",
+      "exampleDisplay": "Аксоло́тль",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "sy",
+      "text": "сы",
+      "exampleSplit": "Ча-сы",
+      "exampleDisplay": "Часы",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "ta",
+      "text": "та",
+      "exampleSplit": "Ги-та-ра",
+      "exampleDisplay": "Гита́ра",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "te",
+      "text": "те",
+      "exampleSplit": "Те-ле-фон",
+      "exampleDisplay": "Телефо́н",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "ti",
+      "text": "ти",
+      "exampleSplit": "Ти-ран-но-завр",
+      "exampleDisplay": "Тиранноза́вр",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "to",
+      "text": "то",
+      "exampleSplit": "Брон-то-завр",
+      "exampleDisplay": "Бронтоза́вр",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "tu",
+      "text": "ту",
+      "exampleSplit": "Ту-кан",
+      "exampleDisplay": "Тукан",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "ty",
+      "text": "ты",
+      "exampleSplit": "Мо-ты-лёк",
+      "exampleDisplay": "Мотылёк",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "tyu",
+      "text": "тю",
+      "exampleSplit": "Тю-лень",
+      "exampleDisplay": "Тюлень",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "uk",
+      "text": "ук",
+      "exampleSplit": "Па-ук",
+      "exampleDisplay": "Паук",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "un",
+      "text": "ун",
+      "exampleSplit": "Кло-ун",
+      "exampleDisplay": "Клоун",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "us",
+      "text": "ус",
+      "exampleSplit": "Стра-ус",
+      "exampleDisplay": "Страус",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "ut",
+      "text": "ут",
+      "exampleSplit": "Ут-ка",
+      "exampleDisplay": "Утка",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "fa",
+      "text": "фа",
+      "exampleSplit": "Фа-кел",
+      "exampleDisplay": "Факел",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "fe",
+      "text": "фе",
+      "exampleSplit": "Кон-фе-та",
+      "exampleDisplay": "Конфета",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "fo",
+      "text": "фо",
+      "exampleSplit": "Ди-ло-фо-завр",
+      "exampleDisplay": "Дилофоза́вр",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "ha",
+      "text": "ха",
+      "exampleSplit": "Че-ре-па-ха",
+      "exampleDisplay": "Черепа́ха",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "hu",
+      "text": "ху",
+      "exampleSplit": "Ху-дож-ник",
+      "exampleDisplay": "Худо́жник",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "tsa",
+      "text": "ца",
+      "exampleSplit": "Я-ще-ри-ца",
+      "exampleDisplay": "Я́щерица",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "tse",
+      "text": "це",
+      "exampleSplit": "Три-це-ра-топс",
+      "exampleDisplay": "Трицера́топс",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "tsi",
+      "text": "ци",
+      "exampleSplit": "Стан-ци-я",
+      "exampleDisplay": "Ста́нция",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "cha",
+      "text": "ча",
+      "exampleSplit": "Ча-сы",
+      "exampleDisplay": "Часы",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "che",
+      "text": "че",
+      "exampleSplit": "Че-ре-па-ха",
+      "exampleDisplay": "Черепа́ха",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "cho",
+      "text": "чо",
+      "exampleSplit": "Вол-чо-нок",
+      "exampleDisplay": "Волчонок",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "sha",
+      "text": "ша",
+      "exampleSplit": "Ка-ша-лот",
+      "exampleDisplay": "Кашало́т",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "she",
+      "text": "ше",
+      "exampleSplit": "Ше-сте-рён-ка",
+      "exampleDisplay": "Шестерёнка",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "shi",
+      "text": "ши",
+      "exampleSplit": "Ма-ши-на",
+      "exampleDisplay": "Машина",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "sho",
+      "text": "шо",
+      "exampleSplit": "Шо-ко-лад",
+      "exampleDisplay": "Шокола́д",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "shu",
+      "text": "шу",
+      "exampleSplit": "Шу-руп",
+      "exampleDisplay": "Шуруп",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "sche",
+      "text": "ще",
+      "exampleSplit": "Я-ще-ри-ца",
+      "exampleDisplay": "Я́щерица",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "yab",
+      "text": "яб",
+      "exampleSplit": "Яб-ло-ко",
+      "exampleDisplay": "Яблоко",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "yak",
+      "text": "як",
+      "exampleSplit": "Ма-як",
+      "exampleDisplay": "Маяк",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "ajs",
+      "text": "айс",
+      "exampleSplit": "Айс-берг",
+      "exampleDisplay": "А́йсберг",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "bak",
+      "text": "бак",
+      "exampleSplit": "Ры-бак",
+      "exampleDisplay": "Рыбак",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "ban",
+      "text": "бан",
+      "exampleSplit": "Ба-ра-бан",
+      "exampleDisplay": "Бараба́н",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "bash",
+      "text": "баш",
+      "exampleSplit": "Баш-ня",
+      "exampleDisplay": "Башня",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "bok",
+      "text": "бок",
+      "exampleSplit": "Ку-бок",
+      "exampleDisplay": "Кубок",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "bol",
+      "text": "бол",
+      "exampleSplit": "Фут-бол",
+      "exampleDisplay": "Футбол",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "bot",
+      "text": "бот",
+      "exampleSplit": "Ро-бот",
+      "exampleDisplay": "Робот",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "boch",
+      "text": "боч",
+      "exampleSplit": "Ба-боч-ка",
+      "exampleDisplay": "Бабочка",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "buz",
+      "text": "буз",
+      "exampleSplit": "Ар-буз",
+      "exampleDisplay": "Арбуз",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "bus",
+      "text": "бус",
+      "exampleSplit": "Ав-то-бус",
+      "exampleDisplay": "Авто́бус",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "vaj",
+      "text": "вай",
+      "exampleSplit": "Трам-вай",
+      "exampleDisplay": "Трамва́й",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "van",
+      "text": "ван",
+      "exampleSplit": "Ди-ван",
+      "exampleDisplay": "Диван",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "var",
+      "text": "вар",
+      "exampleSplit": "По-вар",
+      "exampleDisplay": "Повар",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "ved",
+      "text": "вед",
+      "exampleSplit": "Вед-ро",
+      "exampleDisplay": "Ведро",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "vej",
+      "text": "вей",
+      "exampleSplit": "Му-ра-вей",
+      "exampleDisplay": "Мураве́й",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "ver",
+      "text": "вер",
+      "exampleSplit": "Вер-то-лёт",
+      "exampleDisplay": "Вертолёт",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "vik",
+      "text": "вик",
+      "exampleSplit": "Гру-зо-вик",
+      "exampleDisplay": "Грузови́к",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "vin",
+      "text": "вин",
+      "exampleSplit": "Пинг-вин",
+      "exampleDisplay": "Пингвин",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "voz",
+      "text": "воз",
+      "exampleSplit": "Па-ро-воз",
+      "exampleDisplay": "Парово́з",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "vol",
+      "text": "вол",
+      "exampleSplit": "Вол-чо-нок",
+      "exampleDisplay": "Волчонок",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "vul",
+      "text": "вул",
+      "exampleSplit": "Вул-кан",
+      "exampleDisplay": "Вулкан",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "gad",
+      "text": "гад",
+      "exampleSplit": "Гад-ро-завр",
+      "exampleDisplay": "Гадроза́вр",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "gaj",
+      "text": "гай",
+      "exampleSplit": "Гай-ка",
+      "exampleDisplay": "Гайка",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "gek",
+      "text": "гек",
+      "exampleSplit": "Гек-кон",
+      "exampleDisplay": "Гекко́н",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "gro",
+      "text": "гро",
+      "exampleSplit": "Гро-за",
+      "exampleDisplay": "Гроза",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "gru",
+      "text": "гру",
+      "exampleSplit": "Гру-зо-вик",
+      "exampleDisplay": "Грузови́к",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "gush",
+      "text": "гуш",
+      "exampleSplit": "Ля-гуш-ка",
+      "exampleDisplay": "Лягушка",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "dak",
+      "text": "дак",
+      "exampleSplit": "Пте-ро-дак-тиль",
+      "exampleDisplay": "Птерода́ктиль",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "dar",
+      "text": "дар",
+      "exampleSplit": "Ра-дар",
+      "exampleDisplay": "Рада́р",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "dash",
+      "text": "даш",
+      "exampleSplit": "Ка-ран-даш",
+      "exampleDisplay": "Каранда́ш",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "dil",
+      "text": "дил",
+      "exampleSplit": "Кро-ко-дил",
+      "exampleDisplay": "Крокодил",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "dip",
+      "text": "дип",
+      "exampleSplit": "Дип-ло-док",
+      "exampleDisplay": "Диплодо́к",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "dozh",
+      "text": "дож",
+      "exampleSplit": "Ху-дож-ник",
+      "exampleDisplay": "Худо́жник",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "dok",
+      "text": "док",
+      "exampleSplit": "Дип-ло-док",
+      "exampleDisplay": "Диплодо́к",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "dra",
+      "text": "дра",
+      "exampleSplit": "Дра-кон",
+      "exampleDisplay": "Дракон",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "duk",
+      "text": "дук",
+      "exampleSplit": "Сун-дук",
+      "exampleDisplay": "Сундук",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "dush",
+      "text": "душ",
+      "exampleSplit": "По-душ-ка",
+      "exampleDisplay": "Подушка",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "ezd",
+      "text": "езд",
+      "exampleSplit": "По-езд",
+      "exampleDisplay": "Поезд",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "zhar",
+      "text": "жар",
+      "exampleSplit": "По-жар-ный",
+      "exampleDisplay": "Пожа́рный",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "zhik",
+      "text": "жик",
+      "exampleSplit": "У-жик",
+      "exampleDisplay": "Ужик",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "zhin",
+      "text": "жин",
+      "exampleSplit": "Сне-жин-ка",
+      "exampleDisplay": "Снежи́нка",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "zak",
+      "text": "зак",
+      "exampleSplit": "Рюк-зак",
+      "exampleDisplay": "Рюкза́к",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "zeb",
+      "text": "зеб",
+      "exampleSplit": "Зеб-ра",
+      "exampleDisplay": "Зебра",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "zem",
+      "text": "зем",
+      "exampleSplit": "Зем-ля",
+      "exampleDisplay": "Земля",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "zer",
+      "text": "зер",
+      "exampleSplit": "Зер-ка-ло",
+      "exampleDisplay": "Зе́ркало",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "zon",
+      "text": "зон",
+      "exampleSplit": "Зон-тик",
+      "exampleDisplay": "Зонтик",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "zqya",
+      "text": "зья",
+      "exampleSplit": "О-бе-зья-на",
+      "exampleDisplay": "Обезьяна",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "kal",
+      "text": "кал",
+      "exampleSplit": "Ска-кал-ка",
+      "exampleDisplay": "Скака́лка",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "kan",
+      "text": "кан",
+      "exampleSplit": "Вул-кан",
+      "exampleDisplay": "Вулкан",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "kar",
+      "text": "кар",
+      "exampleSplit": "Кар-но-завр",
+      "exampleDisplay": "Карноза́вр",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "kat",
+      "text": "кат",
+      "exampleSplit": "Са-мо-кат",
+      "exampleDisplay": "Самока́т",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "kej",
+      "text": "кей",
+      "exampleSplit": "Хок-кей",
+      "exampleDisplay": "Хоккей",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "kel",
+      "text": "кел",
+      "exampleSplit": "Фа-кел",
+      "exampleDisplay": "Факел",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "ken",
+      "text": "кен",
+      "exampleSplit": "Кен-гу-ру",
+      "exampleDisplay": "Кенгуру́",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "kir",
+      "text": "кир",
+      "exampleSplit": "Кир-ка",
+      "exampleDisplay": "Кирка",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "klo",
+      "text": "кло",
+      "exampleSplit": "Кло-ун",
+      "exampleDisplay": "Клоун",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "kni",
+      "text": "кни",
+      "exampleSplit": "Кни-га",
+      "exampleDisplay": "Книга",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "kob",
+      "text": "коб",
+      "exampleSplit": "Коб-ра",
+      "exampleDisplay": "Кобра",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "kol",
+      "text": "кол",
+      "exampleSplit": "Ле-до-кол",
+      "exampleDisplay": "Ледоко́л",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "kom",
+      "text": "ком",
+      "exampleSplit": "Ком-байн",
+      "exampleDisplay": "Комба́йн",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "kon",
+      "text": "кон",
+      "exampleSplit": "Дра-кон",
+      "exampleDisplay": "Дракон",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "kop",
+      "text": "коп",
+      "exampleSplit": "Те-лес-коп",
+      "exampleDisplay": "Телеско́п",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "kos",
+      "text": "кос",
+      "exampleSplit": "Кос-мос",
+      "exampleDisplay": "Космос",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "kro",
+      "text": "кро",
+      "exampleSplit": "Кро-вать",
+      "exampleDisplay": "Кровать",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "kuz",
+      "text": "куз",
+      "exampleSplit": "Куз-не-чик",
+      "exampleDisplay": "Кузне́чик",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "kuk",
+      "text": "кук",
+      "exampleSplit": "Кук-ла",
+      "exampleDisplay": "Кукла",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "kus",
+      "text": "кус",
+      "exampleSplit": "Фо-кус-ник",
+      "exampleDisplay": "Фо́кусник",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "lad",
+      "text": "лад",
+      "exampleSplit": "Шо-ко-лад",
+      "exampleDisplay": "Шокола́д",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "lak",
+      "text": "лак",
+      "exampleSplit": "Га-лак-ти-ка",
+      "exampleDisplay": "Гала́ктика",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "lam",
+      "text": "лам",
+      "exampleSplit": "Лам-па",
+      "exampleDisplay": "Лампа",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "lej",
+      "text": "лей",
+      "exampleSplit": "Трол-лей-бус",
+      "exampleDisplay": "Тролле́йбус",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "les",
+      "text": "лес",
+      "exampleSplit": "Те-лес-коп",
+      "exampleDisplay": "Телеско́п",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "let",
+      "text": "лет",
+      "exampleSplit": "Ар-ба-лет",
+      "exampleDisplay": "Арбале́т",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "lin",
+      "text": "лин",
+      "exampleSplit": "Пав-лин",
+      "exampleDisplay": "Павлин",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "lod",
+      "text": "лод",
+      "exampleSplit": "Под-лод-ка",
+      "exampleDisplay": "Подло́дка",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "lozh",
+      "text": "лож",
+      "exampleSplit": "Лож-ка",
+      "exampleDisplay": "Ложка",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "lot",
+      "text": "лот",
+      "exampleSplit": "Ка-ша-лот",
+      "exampleDisplay": "Кашало́т",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "lof",
+      "text": "лоф",
+      "exampleSplit": "Па-ра-за-у-ро-лоф",
+      "exampleDisplay": "Паразауроло́ф",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "lyok",
+      "text": "лёк",
+      "exampleSplit": "Мо-ты-лёк",
+      "exampleDisplay": "Мотылёк",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "lyot",
+      "text": "лёт",
+      "exampleSplit": "Вер-то-лёт",
+      "exampleDisplay": "Вертолёт",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "mag",
+      "text": "маг",
+      "exampleSplit": "Маг-нит",
+      "exampleDisplay": "Магни́т",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "man",
+      "text": "ман",
+      "exampleSplit": "Са-ла-ман-дра",
+      "exampleDisplay": "Салама́ндра",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "mar",
+      "text": "мар",
+      "exampleSplit": "Мар-со-ход",
+      "exampleDisplay": "Марсохо́д",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "mat",
+      "text": "мат",
+      "exampleSplit": "Мат-рос",
+      "exampleDisplay": "Матрос",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "med",
+      "text": "мед",
+      "exampleSplit": "Мед-ведь",
+      "exampleDisplay": "Медведь",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "mer",
+      "text": "мер",
+      "exampleSplit": "Мер-ку-рий",
+      "exampleDisplay": "Мерку́рий",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "mid",
+      "text": "мид",
+      "exampleSplit": "Пи-ра-мид-ка",
+      "exampleDisplay": "Пирами́дка",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "min",
+      "text": "мин",
+      "exampleSplit": "Фла-мин-го",
+      "exampleDisplay": "Флами́нго",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "mok",
+      "text": "мок",
+      "exampleSplit": "За-мок",
+      "exampleDisplay": "За́мок",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "mol",
+      "text": "мол",
+      "exampleSplit": "Бо-го-мол",
+      "exampleDisplay": "Богомо́л",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "mon",
+      "text": "мон",
+      "exampleSplit": "Ли-мон",
+      "exampleDisplay": "Лимон",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "mos",
+      "text": "мос",
+      "exampleSplit": "Кос-мос",
+      "exampleDisplay": "Космос",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "mot",
+      "text": "мот",
+      "exampleSplit": "Бе-ге-мот",
+      "exampleDisplay": "Бегемот",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "nan",
+      "text": "нан",
+      "exampleSplit": "Ба-нан",
+      "exampleDisplay": "Банан",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "nas",
+      "text": "нас",
+      "exampleSplit": "А-на-нас",
+      "exampleDisplay": "Анана́с",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "nep",
+      "text": "неп",
+      "exampleSplit": "Неп-тун",
+      "exampleDisplay": "Непту́н",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "ner",
+      "text": "нер",
+      "exampleSplit": "Ин-же-нер",
+      "exampleDisplay": "Инжене́р",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "nik",
+      "text": "ник",
+      "exampleSplit": "Чай-ник",
+      "exampleDisplay": "Чайник",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "nit",
+      "text": "нит",
+      "exampleSplit": "Маг-нит",
+      "exampleDisplay": "Магни́т",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "nog",
+      "text": "ног",
+      "exampleSplit": "Ось-ми-ног",
+      "exampleDisplay": "Осьмино́г",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "nok",
+      "text": "нок",
+      "exampleSplit": "Тиг-рё-нок",
+      "exampleDisplay": "Тигрёнок",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "nos",
+      "text": "нос",
+      "exampleSplit": "Нос-ки",
+      "exampleDisplay": "Носки",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "nyj",
+      "text": "ный",
+      "exampleSplit": "По-жар-ный",
+      "exampleDisplay": "Пожа́рный",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "nqe",
+      "text": "нье",
+      "exampleSplit": "Пе-че-нье",
+      "exampleDisplay": "Печенье",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "ost",
+      "text": "ост",
+      "exampleSplit": "Ост-ров",
+      "exampleDisplay": "О́стров",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "osq",
+      "text": "ось",
+      "exampleSplit": "Ось-ми-ног",
+      "exampleDisplay": "Осьмино́г",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "pav",
+      "text": "пав",
+      "exampleSplit": "Пав-лин",
+      "exampleDisplay": "Павлин",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "pad",
+      "text": "пад",
+      "exampleSplit": "Во-до-пад",
+      "exampleDisplay": "Водопа́д",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "pan",
+      "text": "пан",
+      "exampleSplit": "Пан-те-ра",
+      "exampleDisplay": "Пантера",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "pas",
+      "text": "пас",
+      "exampleSplit": "Ком-пас",
+      "exampleDisplay": "Ко́мпас",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "ped",
+      "text": "пед",
+      "exampleSplit": "Ве-ло-си-пед",
+      "exampleDisplay": "Велосипе́д",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "pits",
+      "text": "пиц",
+      "exampleSplit": "Пиц-ца",
+      "exampleDisplay": "Пицца",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "pla",
+      "text": "пла",
+      "exampleSplit": "Пла-не-та",
+      "exampleDisplay": "Плане́та",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "ple",
+      "text": "пле",
+      "exampleSplit": "Пле-зи-о-завр",
+      "exampleDisplay": "Плезиоза́вр",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "plu",
+      "text": "плу",
+      "exampleSplit": "Плу-тон",
+      "exampleDisplay": "Плуто́н",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "pod",
+      "text": "под",
+      "exampleSplit": "Под-лод-ка",
+      "exampleDisplay": "Подло́дка",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "por",
+      "text": "пор",
+      "exampleSplit": "То-пор",
+      "exampleDisplay": "Топор",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "pte",
+      "text": "пте",
+      "exampleSplit": "Пте-ро-дак-тиль",
+      "exampleDisplay": "Птерода́ктиль",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "push",
+      "text": "пуш",
+      "exampleSplit": "Пуш-ка",
+      "exampleDisplay": "Пушка",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "pche",
+      "text": "пче",
+      "exampleSplit": "Пче-ла",
+      "exampleDisplay": "Пчела",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "ran",
+      "text": "ран",
+      "exampleSplit": "Ка-ран-даш",
+      "exampleDisplay": "Каранда́ш",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "rap",
+      "text": "рап",
+      "exampleSplit": "Рап-тор",
+      "exampleDisplay": "Раптор",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "rat",
+      "text": "рат",
+      "exampleSplit": "Пи-рат",
+      "exampleDisplay": "Пират",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "raf",
+      "text": "раф",
+      "exampleSplit": "Жи-раф",
+      "exampleDisplay": "Жираф",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "rezh",
+      "text": "реж",
+      "exampleSplit": "Ва-реж-ки",
+      "exampleDisplay": "Ва́режки",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "rej",
+      "text": "рей",
+      "exampleSplit": "Ба-та-рей-ка",
+      "exampleDisplay": "Батаре́йка",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "rij",
+      "text": "рий",
+      "exampleSplit": "Мер-ку-рий",
+      "exampleDisplay": "Мерку́рий",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "rob",
+      "text": "роб",
+      "exampleSplit": "Суг-роб",
+      "exampleDisplay": "Сугроб",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "rov",
+      "text": "ров",
+      "exampleSplit": "Ост-ров",
+      "exampleDisplay": "О́стров",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "rog",
+      "text": "рог",
+      "exampleSplit": "Но-со-рог",
+      "exampleDisplay": "Носорог",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "ros",
+      "text": "рос",
+      "exampleSplit": "Мат-рос",
+      "exampleDisplay": "Матрос",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "rup",
+      "text": "руп",
+      "exampleSplit": "Шу-руп",
+      "exampleDisplay": "Шуруп",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "rus",
+      "text": "рус",
+      "exampleSplit": "Па-рус-ник",
+      "exampleDisplay": "Па́русник",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "ryuk",
+      "text": "рюк",
+      "exampleSplit": "Рюк-зак",
+      "exampleDisplay": "Рюкза́к",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "ryol",
+      "text": "рёл",
+      "exampleSplit": "О-рёл",
+      "exampleDisplay": "Орёл",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "ryon",
+      "text": "рён",
+      "exampleSplit": "Ше-сте-рён-ка",
+      "exampleDisplay": "Шестерёнка",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "sab",
+      "text": "саб",
+      "exampleSplit": "Саб-ля",
+      "exampleDisplay": "Сабля",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "sin",
+      "text": "син",
+      "exampleSplit": "А-пель-син",
+      "exampleDisplay": "Апельси́н",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "ska",
+      "text": "ска",
+      "exampleSplit": "Ска-фандр",
+      "exampleDisplay": "Скафа́ндр",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "slo",
+      "text": "сло",
+      "exampleSplit": "Сло-нё-нок",
+      "exampleDisplay": "Слонёнок",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "sne",
+      "text": "сне",
+      "exampleSplit": "Сне-жин-ка",
+      "exampleDisplay": "Снежи́нка",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "spa",
+      "text": "спа",
+      "exampleSplit": "Спа-са-тель",
+      "exampleDisplay": "Спаса́тель",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "spi",
+      "text": "спи",
+      "exampleSplit": "Спи-но-завр",
+      "exampleDisplay": "Спиноза́вр",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "ste",
+      "text": "сте",
+      "exampleSplit": "Сте-го-завр",
+      "exampleDisplay": "Стегоза́вр",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "sug",
+      "text": "суг",
+      "exampleSplit": "Суг-роб",
+      "exampleDisplay": "Сугроб",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "sun",
+      "text": "сун",
+      "exampleSplit": "Сун-дук",
+      "exampleDisplay": "Сундук",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "tan",
+      "text": "тан",
+      "exampleSplit": "Ка-пи-тан",
+      "exampleDisplay": "Капита́н",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "tar",
+      "text": "тар",
+      "exampleSplit": "Тар-бо-завр",
+      "exampleDisplay": "Тарбоза́вр",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "tek",
+      "text": "тек",
+      "exampleSplit": "Де-тек-тив",
+      "exampleDisplay": "Детекти́в",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "tel",
+      "text": "тел",
+      "exampleSplit": "Дя-тел",
+      "exampleDisplay": "Дятел",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "ter",
+      "text": "тер",
+      "exampleSplit": "Ка-тер",
+      "exampleDisplay": "Катер",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "tiv",
+      "text": "тив",
+      "exampleSplit": "Де-тек-тив",
+      "exampleDisplay": "Детекти́в",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "tig",
+      "text": "тиг",
+      "exampleSplit": "Тиг-рё-нок",
+      "exampleDisplay": "Тигрёнок",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "tik",
+      "text": "тик",
+      "exampleSplit": "Зон-тик",
+      "exampleDisplay": "Зонтик",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "tin",
+      "text": "тин",
+      "exampleSplit": "Бо-тин-ки",
+      "exampleDisplay": "Ботинки",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "tok",
+      "text": "ток",
+      "exampleSplit": "Мо-ло-ток",
+      "exampleDisplay": "Молото́к",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "ton",
+      "text": "тон",
+      "exampleSplit": "Пи-тон",
+      "exampleDisplay": "Питон",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "tor",
+      "text": "тор",
+      "exampleSplit": "Рап-тор",
+      "exampleDisplay": "Раптор",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "tri",
+      "text": "три",
+      "exampleSplit": "Три-це-ра-топс",
+      "exampleDisplay": "Трицера́топс",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "tun",
+      "text": "тун",
+      "exampleSplit": "Неп-тун",
+      "exampleDisplay": "Непту́н",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "tut",
+      "text": "тут",
+      "exampleSplit": "Ба-тут",
+      "exampleDisplay": "Батут",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "fer",
+      "text": "фер",
+      "exampleSplit": "Фер-мер",
+      "exampleDisplay": "Фермер",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "fin",
+      "text": "фин",
+      "exampleSplit": "Дель-фин",
+      "exampleDisplay": "Дельфин",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "fla",
+      "text": "фла",
+      "exampleSplit": "Фла-мин-го",
+      "exampleDisplay": "Флами́нго",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "fon",
+      "text": "фон",
+      "exampleSplit": "Те-ле-фон",
+      "exampleDisplay": "Телефо́н",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "fut",
+      "text": "фут",
+      "exampleSplit": "Фут-бол",
+      "exampleDisplay": "Футбол",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "hod",
+      "text": "ход",
+      "exampleSplit": "Лу-но-ход",
+      "exampleDisplay": "Лунохо́д",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "hok",
+      "text": "хок",
+      "exampleSplit": "Хок-кей",
+      "exampleDisplay": "Хоккей",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "tsap",
+      "text": "цап",
+      "exampleSplit": "Цап-ля",
+      "exampleDisplay": "Цапля",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "chaj",
+      "text": "чай",
+      "exampleSplit": "Чай-ник",
+      "exampleDisplay": "Чайник",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "chash",
+      "text": "чаш",
+      "exampleSplit": "Чаш-ка",
+      "exampleDisplay": "Чашка",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "chej",
+      "text": "чей",
+      "exampleSplit": "Ру-чей",
+      "exampleDisplay": "Руче́й",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "chik",
+      "text": "чик",
+      "exampleSplit": "Куз-не-чик",
+      "exampleDisplay": "Кузне́чик",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "chok",
+      "text": "чок",
+      "exampleSplit": "Свер-чок",
+      "exampleDisplay": "Сверчок",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "shaj",
+      "text": "шай",
+      "exampleSplit": "Шай-ба",
+      "exampleDisplay": "Шайба",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "shap",
+      "text": "шап",
+      "exampleSplit": "Шап-ка",
+      "exampleDisplay": "Шапка",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "sher",
+      "text": "шер",
+      "exampleSplit": "Шер-шень",
+      "exampleDisplay": "Ше́ршень",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "schyot",
+      "text": "щёт",
+      "exampleSplit": "Щёт-ка",
+      "exampleDisplay": "Щётка",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "eks",
+      "text": "экс",
+      "exampleSplit": "Экс-ка-ва-тор",
+      "exampleDisplay": "Экскава́тор",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "bajn",
+      "text": "байн",
+      "exampleSplit": "Ком-байн",
+      "exampleDisplay": "Комба́йн",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "bedq",
+      "text": "бедь",
+      "exampleSplit": "Ле-бедь",
+      "exampleDisplay": "Лебедь",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "berg",
+      "text": "берг",
+      "exampleSplit": "Айс-берг",
+      "exampleDisplay": "А́йсберг",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "bron",
+      "text": "брон",
+      "exampleSplit": "Брон-то-завр",
+      "exampleDisplay": "Бронтоза́вр",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "bulq",
+      "text": "буль",
+      "exampleSplit": "Буль-до-зер",
+      "exampleDisplay": "Бульдо́зер",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "vatq",
+      "text": "вать",
+      "exampleSplit": "Кро-вать",
+      "exampleDisplay": "Кровать",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "vedq",
+      "text": "ведь",
+      "exampleSplit": "Мед-ведь",
+      "exampleDisplay": "Медведь",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "vyort",
+      "text": "вёрт",
+      "exampleSplit": "От-вёрт-ка",
+      "exampleDisplay": "Отвёртка",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "grad",
+      "text": "град",
+      "exampleSplit": "Ви-но-град",
+      "exampleDisplay": "Виногра́д",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "dalq",
+      "text": "даль",
+      "exampleSplit": "Ме-даль",
+      "exampleDisplay": "Медаль",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "delq",
+      "text": "дель",
+      "exampleSplit": "Дель-фин",
+      "exampleDisplay": "Дельфин",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "drom",
+      "text": "дром",
+      "exampleSplit": "Кос-мо-дром",
+      "exampleDisplay": "Космодро́м",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "zavr",
+      "text": "завр",
+      "exampleSplit": "Ди-но-завр",
+      "exampleDisplay": "Диноза́вр",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "zvez",
+      "text": "звез",
+      "exampleSplit": "Звез-да",
+      "exampleDisplay": "Звезда",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "klub",
+      "text": "клуб",
+      "exampleSplit": "Клуб-ни-ка",
+      "exampleDisplay": "Клубника",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "klyush",
+      "text": "клюш",
+      "exampleSplit": "Клюш-ка",
+      "exampleDisplay": "Клюшка",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "konq",
+      "text": "конь",
+      "exampleSplit": "Конь-ки",
+      "exampleDisplay": "Коньки",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "korq",
+      "text": "корь",
+      "exampleSplit": "Я-корь",
+      "exampleDisplay": "Якорь",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "kran",
+      "text": "кран",
+      "exampleSplit": "Ав-то-кран",
+      "exampleDisplay": "Автокра́н",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "kurt",
+      "text": "курт",
+      "exampleSplit": "Курт-ка",
+      "exampleDisplay": "Куртка",
+      "setTitle": "Дом и семья"
+    },
+    {
+      "key": "lenq",
+      "text": "лень",
+      "exampleSplit": "Тю-лень",
+      "exampleDisplay": "Тюлень",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "lqvyo",
+      "text": "львё",
+      "exampleSplit": "Львё-нок",
+      "exampleDisplay": "Львёнок",
+      "setTitle": "Животные"
+    },
+    {
+      "key": "mars",
+      "text": "марс",
+      "exampleSplit": "Марс",
+      "exampleDisplay": "Марс",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "menq",
+      "text": "мень",
+      "exampleSplit": "Ка-мень",
+      "exampleDisplay": "Камень",
+      "setTitle": "Природа"
+    },
+    {
+      "key": "navt",
+      "text": "навт",
+      "exampleSplit": "Кос-мо-навт",
+      "exampleDisplay": "Космона́вт",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "narq",
+      "text": "нарь",
+      "exampleSplit": "Фо-нарь",
+      "exampleDisplay": "Фонарь",
+      "setTitle": "Роботы"
+    },
+    {
+      "key": "pelq",
+      "text": "пель",
+      "exampleSplit": "А-пель-син",
+      "exampleDisplay": "Апельси́н",
+      "setTitle": "Еда"
+    },
+    {
+      "key": "ping",
+      "text": "пинг",
+      "exampleSplit": "Пинг-вин",
+      "exampleDisplay": "Пингвин",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "pulq",
+      "text": "пуль",
+      "exampleSplit": "Ка-та-пуль-та",
+      "exampleDisplay": "Катапу́льта",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "sval",
+      "text": "свал",
+      "exampleSplit": "Са-мо-свал",
+      "exampleDisplay": "Самосва́л",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "sver",
+      "text": "свер",
+      "exampleSplit": "Свер-чок",
+      "exampleDisplay": "Сверчок",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "svet",
+      "text": "свет",
+      "exampleSplit": "Свет-ля-чок",
+      "exampleDisplay": "Светлячо́к",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "svis",
+      "text": "свис",
+      "exampleSplit": "Свис-ток",
+      "exampleDisplay": "Свисток",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "skor",
+      "text": "скор",
+      "exampleSplit": "Скор-пи-он",
+      "exampleDisplay": "Скорпио́н",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "soln",
+      "text": "солн",
+      "exampleSplit": "Солн-це",
+      "exampleDisplay": "Солнце",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "sput",
+      "text": "спут",
+      "exampleSplit": "Спут-ник",
+      "exampleDisplay": "Спутник",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "stan",
+      "text": "стан",
+      "exampleSplit": "Стан-ци-я",
+      "exampleDisplay": "Ста́нция",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "stra",
+      "text": "стра",
+      "exampleSplit": "Стра-ус",
+      "exampleDisplay": "Страус",
+      "setTitle": "Птицы"
+    },
+    {
+      "key": "stre",
+      "text": "стре",
+      "exampleSplit": "Стре-ко-за",
+      "exampleDisplay": "Стрекоза́",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "stro",
+      "text": "стро",
+      "exampleSplit": "Стро-и-тель",
+      "exampleDisplay": "Строи́тель",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "telq",
+      "text": "тель",
+      "exampleSplit": "Стро-и-тель",
+      "exampleDisplay": "Строи́тель",
+      "setTitle": "Профессии"
+    },
+    {
+      "key": "tilq",
+      "text": "тиль",
+      "exampleSplit": "Пте-ро-дак-тиль",
+      "exampleDisplay": "Птерода́ктиль",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "tops",
+      "text": "топс",
+      "exampleSplit": "Три-це-ра-топс",
+      "exampleDisplay": "Трицера́топс",
+      "setTitle": "Динозавры"
+    },
+    {
+      "key": "trak",
+      "text": "трак",
+      "exampleSplit": "Трак-тор",
+      "exampleDisplay": "Трактор",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "tram",
+      "text": "трам",
+      "exampleSplit": "Трам-вай",
+      "exampleDisplay": "Трамва́й",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "trol",
+      "text": "трол",
+      "exampleSplit": "Трол-лей-бус",
+      "exampleDisplay": "Тролле́йбус",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "turn",
+      "text": "турн",
+      "exampleSplit": "Са-турн",
+      "exampleDisplay": "Сату́рн",
+      "setTitle": "Планеты"
+    },
+    {
+      "key": "tsarq",
+      "text": "царь",
+      "exampleSplit": "Ры-царь",
+      "exampleDisplay": "Рыцарь",
+      "setTitle": "Рыцари"
+    },
+    {
+      "key": "tsikl",
+      "text": "цикл",
+      "exampleSplit": "Мо-то-цикл",
+      "exampleDisplay": "Мотоци́кл",
+      "setTitle": "Техника"
+    },
+    {
+      "key": "shenq",
+      "text": "шень",
+      "exampleSplit": "Шер-шень",
+      "exampleDisplay": "Ше́ршень",
+      "setTitle": "Жуки"
+    },
+    {
+      "key": "shtan",
+      "text": "штан",
+      "exampleSplit": "Штан-га",
+      "exampleDisplay": "Штанга",
+      "setTitle": "Спорт"
+    },
+    {
+      "key": "lotlq",
+      "text": "лотль",
+      "exampleSplit": "Ак-со-лотль",
+      "exampleDisplay": "Аксоло́тль",
+      "setTitle": "Рептилии"
+    },
+    {
+      "key": "rablq",
+      "text": "рабль",
+      "exampleSplit": "Ко-рабль",
+      "exampleDisplay": "Корабль",
+      "setTitle": "Космос"
+    },
+    {
+      "key": "fandr",
+      "text": "фандр",
+      "exampleSplit": "Ска-фандр",
+      "exampleDisplay": "Скафа́ндр",
+      "setTitle": "Космос"
+    }
+  ]
+}

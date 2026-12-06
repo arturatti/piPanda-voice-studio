@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>piPanda — Запись озвучки</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">🐼</span>
+        <div>
+          <div class="brand-title">piPanda Озвучка</div>
+          <div class="sync-status" id="syncStatus">Проверка подключения…</div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button class="icon-btn" id="syncNowBtn" type="button" title="Отправить в GitHub сейчас">
+          <span id="syncBadge">☁️ 0</span>
+        </button>
+        <button class="icon-btn" id="settingsBtn" type="button" title="Настройки и GitHub">⚙️</button>
+      </div>
+    </header>
+
+    <div class="tabs-row">
+      <div class="segmented" role="tablist">
+        <button class="seg-btn active" data-tab="words" id="tabWords" type="button">
+          Слова <span class="count" id="countWords">0/268</span>
+        </button>
+        <button class="seg-btn" data-tab="syllables" id="tabSyllables" type="button">
+          Слоги <span class="count" id="countSyllables">0/353</span>
+        </button>
+      </div>
+      <label class="filter-toggle">
+        <input type="checkbox" id="onlyMissingToggle" checked />
+        <span>Только неготовые</span>
+      </label>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="progress-meta">
+        <span id="cardCounter">0 / 0</span>
+        <span id="setFilterWrap">
+          <select id="setFilter" aria-label="Фильтр темы"></select>
+        </span>
+      </div>
+    </div>
+
+    <main class="stage">
+      <section class="card" id="promptCard">
+        <div class="card-badges">
+          <span class="badge-topic" id="cardTopic">—</span>
+          <span class="badge-state" id="cardState">Не записано</span>
+        </div>
+
+        <div class="card-main">
+          <div class="prompt-word" id="promptText">Загрузка…</div>
+          <div class="prompt-sub" id="promptSub"></div>
+        </div>
+
+        <div class="wave-meter" aria-hidden="true">
+          <div class="meter-track"><div class="meter-fill" id="meterFill"></div></div>
+          <div class="meter-threshold" id="meterThreshold"></div>
+        </div>
+        <div class="status-hint" id="recorderHint">Отключите AirPods — встроенный микрофон iPhone пишет чище</div>
+      </section>
+    </main>
+
+    <footer class="controls">
+      <div class="mode-switch">
+        <button class="mode-pill active" data-mode="auto" id="modeAuto" type="button">Автопоток</button>
+        <button class="mode-pill" data-mode="manual" id="modeManual" type="button">Вручную</button>
+      </div>
+
+      <div class="main-actions">
+        <button class="secondary-btn" id="prevBtn" type="button">◀ Назад</button>
+
+        <button class="record-btn" id="recordBtn" type="button">
+          <span class="rec-dot"></span>
+          <span class="rec-label" id="recordBtnLabel">Начать</span>
+        </button>
+
+        <button class="secondary-btn" id="nextBtn" type="button">Пропуск ▶</button>
+      </div>
+
+      <div class="sub-actions">
+        <button class="ghost-btn" id="playBtn" type="button" disabled>▶ Послушать дубль</button>
+        <button class="ghost-btn danger" id="deleteBtn" type="button" disabled>Удалить</button>
+      </div>
+    </footer>
+  </div>
+
+  <div class="modal-backdrop hidden" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <h2 id="settingsTitle">Настройки и GitHub</h2>
+        <button class="close-btn" id="closeSettingsBtn" type="button" aria-label="Закрыть">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="field-group">
+          <label for="ghRepoInput">Приватный репозиторий (owner/repo)</label>
+          <input id="ghRepoInput" type="text" autocomplete="off" spellcheck="false" />
+        </div>
+
+        <div class="field-group">
+          <label for="ghTokenInput">GitHub токен (Fine-grained PAT)</label>
+          <input id="ghTokenInput" type="password" placeholder="github_pat_..." autocomplete="off" spellcheck="false" />
+          <div class="field-hint">Токен хранится только в браузере на этом устройстве.</div>
+        </div>
+
+        <div class="row-btns">
+          <button class="primary-small" id="saveGhBtn" type="button">Сохранить и проверить</button>
+          <button class="ghost-small" id="refreshRemoteBtn" type="button">Обновить список с GitHub</button>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="field-group">
+          <label for="vadSlider">Порог микрофона для автопотока: <strong id="vadVal">2.2%</strong></label>
+          <input id="vadSlider" type="range" min="0.8" max="8.0" step="0.2" value="2.2" />
+          <div class="field-hint">Если пропускает начало или срабатывает на фон — подвигайте ползунок.</div>
+        </div>
+
+        <div class="field-group">
+          <label for="silenceSlider">Пауза после слова (мс): <strong id="silenceVal">750</strong></label>
+          <input id="silenceSlider" type="range" min="450" max="1300" step="50" value="750" />
+        </div>
+
+        <hr class="divider" />
+
+        <div class="row-btns">
+          <button class="ghost-small" id="exportZipBtn" type="button">Скачать локальные записи (ZIP)</button>
+          <button class="ghost-small danger" id="clearLocalBtn" type="button">Очистить локальный кэш</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
