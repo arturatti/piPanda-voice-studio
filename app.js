@@ -300,7 +300,7 @@
     if (state.tab === 'words') {
       els.cardTopic.textContent = item.setTitle;
       els.promptText.textContent = item.display;
-      els.promptSub.textContent = item.split;
+      els.promptSub.textContent = 'произнесите слово целиком';
     } else {
       els.cardTopic.textContent = `Слог · ${item.setTitle}`;
       els.promptText.textContent = item.text;
